@@ -1,9 +1,9 @@
 {
-  "versionCode": 4,
-  "versionName": "0.1.3",
+  "versionCode": 5,
+  "versionName": "0.1.4",
   "url": "https://github.com/PotatoRecomp/Fatal-Frame-Collection-Android/releases/latest",
   "notes": {
-    "en": "Fixed walking and aiming with touch controls in the Camera Obscura Finder.",
-    "id": "Memperbaiki jalan dan arah kamera dengan kontrol touch saat mode Camera Obscura."
+    "en": "Less slowdown while a ghost is on screen, mostly on slower phones.",
+    "id": "Berkurangnya lag saat ada hantu di layar, terutama di HP yang lebih lambat."
   }
 }
